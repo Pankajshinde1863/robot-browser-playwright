@@ -1,0 +1,8 @@
+*.html
+*.xml
+*.log
+*.logs
+robot-browser-env/*
+.pabotsuitenames
+pabot_results/*
+playwright-log.txt
